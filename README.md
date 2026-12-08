@@ -2,6 +2,15 @@
 
 Lumiere turns any M3U playlist or Xtream account into a calm, cinematic home screen. 
 
+> [!NOTE]
+> Lumiere is a media player and library organizer for playlists and sources that you add yourself. Lumiere does not host, provide, broadcast, sell, or supply any channels, videos, or other audiovisual content, and we have no affiliation with any content, channel, or streaming provider.
+> You are solely responsible for:
+>
+> - any M3U playlist, Xtream-compatible login, or other source you add to the App;
+> - confirming that you are legally authorized to access and stream that content; and
+> - how you use the App and any content you reach through it.
+
+
 ## Table of Contents
 
 - [Screenshots](#Screenshots)
