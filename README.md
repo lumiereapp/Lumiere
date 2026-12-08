@@ -9,13 +9,11 @@ Lumiere turns any M3U playlist or Xtream account into a calm, cinematic home scr
 - [FAQ](#FAQ)
 
 ## Screenshots
-<table>
-   <tr>
-      <td><img src="resources/Lumiere 1.png" alt="Screenshot 1" /></td>
-      <td><img src="resources/Lumiere 2.png" alt="Screenshot 2" /></td>
-      <td><img src="resources/Lumiere 3.png" alt="Screenshot 3" /></td>
-   </tr>
-</table>
+
+   <img src="resources/Lumiere 1.png" alt="Screenshot 1" />
+   <img src="resources/Lumiere 2.png" alt="Screenshot 2" />
+   <img src="resources/Lumiere 3.png" alt="Screenshot 3" />
+
 
 ## Features
 
