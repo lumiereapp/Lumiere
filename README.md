@@ -46,6 +46,9 @@ A: You can create your own theme for the app, change the look of the EPG guide, 
 **Q: What devices are supported?**
 A: I have tested the app on my own iPhone 16 Pro and iPad Pro. I don't own an Apple TV, so support for that is not ready yet. 
 
+**Q: What iOS versions are tested**
+A: This app is written in XCode for iOS 26+ and iPadOS 26+. I have not tested sideloading this app on a lower OS version, which might work. 
+
 **Q: How do I report a bug?**
 A: Please create an issue on GitHub with a detailed description and reproduction steps.
 
