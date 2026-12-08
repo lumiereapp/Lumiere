@@ -20,6 +20,7 @@ Lumiere integrates with the following third-party services to provide optional f
 - **OpenSubtitles** — searches and downloads subtitles using your own OpenSubtitles account, if you choose to sign in to one.
 - **Google Cast SDK** — discovers Cast-enabled devices on your network and streams content you've added to them; it only transmits content you already provided and does not collect analytics on our behalf.
 - **MobileVLCKit (VLC)** — an open-source playback engine that runs locally on your device; it does not transmit data anywhere on its own.
+- **Trakt** - Uses Trakt syncing favorites and watch history between devices. Lumiere uses Trakt but is not endorsed or certified by Trakt
 
 We encourage you to review each service's own privacy policy if you use that feature.
 
