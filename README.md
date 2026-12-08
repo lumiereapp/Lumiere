@@ -27,6 +27,7 @@ Lumiere turns any M3U playlist or Xtream account into a calm, cinematic home scr
 > [!NOTE]
 > Lumiere uses Trakt but is not endorsed or certified by Trakt.
 
+[<img src="resources/kofi.png" width="200">](https://ko-fi.com/lumiereapp_/)
 
 ## FAQ
 
