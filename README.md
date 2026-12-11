@@ -31,7 +31,6 @@ Lumiere turns any M3U playlist or Xtream account into a calm, cinematic home scr
 - 🎯 **Full EPG-Guide** - Check what has been on or what is going to be on
 - 💎 **OpenSubtitles and Trakt support** - Use Trakt to synchronise favorites and watch history between devices
 - 🔧 **Highly customizable** - Change the icon, the look of the EPG or use the complete theme builder, where you can create your own theme.
-- 📱 **Offline watching** - The ability to download your content and watch when you don't have internet.
 
 > [!NOTE]
 > Lumiere uses Trakt but is not endorsed or certified by Trakt.
