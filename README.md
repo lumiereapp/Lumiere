@@ -10,6 +10,7 @@ Lumiere turns any M3U playlist or Xtream account into a calm, cinematic home scr
 > - confirming that you are legally authorized to access and stream that content; and
 > - how you use the App and any content you reach through it.
 
+[Add to Feather](feather://source/https://raw.githubusercontent.com/lumiereapp/Lumiere/main/feather-repo.json)
 
 ## Table of Contents
 
