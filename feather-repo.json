@@ -1,0 +1,33 @@
+{
+  "name": "Lumiere",
+  "identifier": "com.launchberrystudios.lumiere.repo",
+  "iconURL": "https://raw.githubusercontent.com/lumiereapp/Lumiere/main/resources/Lumiere-iOS-Default-1024@1x.png",
+  "website": "https://github.com/lumiereapp/Lumiere",
+  "apps": [
+    {
+      "name": "Lumiere",
+      "bundleIdentifier": "com.launchberrystudios.lumiere",
+      "developerName": "Launchberry Studios",
+      "iconURL": "https://raw.githubusercontent.com/lumiereapp/Lumiere/main/resources/Lumiere-iOS-Default-1024@1x.png",
+      "localizedDescription": "Lumiere is an IPTV and Xtream Codes player for iOS. Point it at your own M3U playlist or Xtream Codes provider to browse Live TV, Movies and Series with a fast, native SwiftUI interface, catch-up/timeshift replay, subtitle support, Trakt scrobbling and Continue Watching sync across devices, and TVDB-powered artwork and metadata for your library.",
+      "subtitle": "IPTV & Xtream Codes player",
+      "tintColor": "e0a63a",
+      "version": "1.0",
+      "versionDate": "2026-12-12T00:00:00Z",
+      "size": 105366085,
+      "downloadURL": "https://github.com/lumiereapp/Lumiere/releases/download/v1.0/Lumiere.v1.0.ipa",
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-12-12T00:00:00Z",
+          "size": 105366085,
+          "downloadURL": "https://github.com/lumiereapp/Lumiere/releases/download/v1.0/Lumiere.v1.0.ipa",
+          "localizedDescription": "- Fix MetricKit crash on launch and add a Support Lumiere donation row in Settings\n- Disable the downloads feature temporarily while an IPTV provider connection issue is fixed\n- Sign out of Trakt automatically on an expired/401 session instead of silently failing forever\n- Fix Recent Searches rows not being tappable on iPad's Search tab\n- Fix the error card flashing during automatic playback retries\n- Add MetricKit-backed crash diagnostics logging\n- Add catch-up/timeshift replay with seekable scrubbing\n- Add subtitle sync quick-nudge and reset for downloaded subtitles\n- Fix episode-advance Trakt sync being rejected for short progress\n- Push next-episode progress to Trakt so Continue Watching stays in sync across devices\n- Various Home screen and tab-switching performance fixes"
+        }
+      ],
+      "appPermissions": {},
+      "screenshotURLs": []
+    }
+  ],
+  "news": []
+}
