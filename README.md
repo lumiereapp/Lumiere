@@ -12,6 +12,8 @@ Lumiere turns any M3U playlist or Xtream account into a calm, cinematic home scr
 
 [Add to your repo](https://altdirect.app/?url=https://raw.githubusercontent.com/lumiereapp/Lumiere/main/feather-repo.json)
 
+AFTV Download code: 8483847
+
 ## Table of Contents
 
 - [Screenshots](#Screenshots)
