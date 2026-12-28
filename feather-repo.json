@@ -12,11 +12,18 @@
       "localizedDescription": "Lumiere is an IPTV and Xtream Codes player for iOS. Point it at your own M3U playlist or Xtream Codes provider to browse Live TV, Movies and Series with a fast, native SwiftUI interface, catch-up/timeshift replay, subtitle support, Trakt scrobbling and Continue Watching sync across devices, and TVDB-powered artwork and metadata for your library.",
       "subtitle": "IPTV & Xtream Codes player",
       "tintColor": "e0a63a",
-      "version": "1.0",
-      "versionDate": "2026-12-12T00:00:00Z",
-      "size": 105366085,
-      "downloadURL": "https://github.com/lumiereapp/Lumiere/releases/download/v1.0/Lumiere.v1.0.ipa",
+      "version": "1.0.1",
+      "versionDate": "2026-12-28T00:00:00Z",
+      "size": 106234328,
+      "downloadURL": "https://github.com/lumiereapp/Lumiere/releases/download/v1.0.1/Lumiere-1.0.1.ipa",
       "versions": [
+        {
+          "version": "1.0.1",
+          "date": "2026-12-28T00:00:00Z",
+          "size": 106234328,
+          "downloadURL": "https://github.com/lumiereapp/Lumiere/releases/download/v1.0.1/Lumiere-1.0.1.ipa",
+          "localizedDescription": "- Beta release of Mac, Android TV, and Apple TV (tvOS)\n- Import a source by scanning a provider's own QR code (auto-detects Xtream vs. M3U and prefills the form) or another already-set-up Lumiere device's pairing QR to import its sources directly\n- QR codes across all platforms now share one visual style: black-and-white modules with the Lumiere mark embedded in the center\n- Fix Trakt sync not registering some completed episodes due to a duration-mismatch bug (iOS, Mac, Android TV)\n- Fix Trakt silently rejecting a sync while still being treated as successful (Android TV)\n- Fix Trakt rejecting a near-the-start pause/exit due to near-0% progress (iOS, Mac)\n- Fix Continue Watching not updating after finishing an episode until a manual refresh (iOS, Mac)\n\nKnown limitation: marking an episode unwatched or removing it from Continue Watching doesn't push that change to Trakt yet on any platform."
+        },
         {
           "version": "1.0",
           "date": "2026-12-12T00:00:00Z",
